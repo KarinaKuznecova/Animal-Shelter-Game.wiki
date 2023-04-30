@@ -7,7 +7,7 @@ Animal stats:
 * favorite
 
 Animal types:
-* cat
+* [cat](https://github.com/KarinaKuznecova/Animal-Shelter-Game/wiki/Cats)
 * rat
 * mouse
 * dog
