@@ -1,20 +1,19 @@
-Animal needs:
-hunger
-thirst
-energy
-
-age
-name
-favorite
+Animal stats:
+* hunger
+* thirst
+* energy
+* age
+* name
+* favorite
 
 Animal types:
-cat
-rat
-mouse
-dog
-pig
-chicken
-bunny
+* cat
+* rat
+* mouse
+* dog
+* pig
+* chicken
+* bunny
 
 Animal could be found in the bushes.
 
